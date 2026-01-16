@@ -1,0 +1,97 @@
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #ccc;
+    border-top-color: #000;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+  }
+  
+  .is-hidden {
+    display: none;
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    padding: 20px;
+  }
+
+  .gallery-container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .search-bar {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .search-bar input[type="text"] {
+    padding: 8px 12px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  .search-bar button {
+    padding: 9px 16px;
+    border: none;
+    background-color: #4a90e2;
+    color: white;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .search-bar button:hover {
+    background-color: #357abd;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 15px;
+  }
+
+  .gallery-item {
+    background: white;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    display: block;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .info {
+    display: flex;
+    justify-content: space-around;
+    padding: 8px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #eee;
+  }
+
+  .info div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .info span {
+    font-weight: bold;
+  }
